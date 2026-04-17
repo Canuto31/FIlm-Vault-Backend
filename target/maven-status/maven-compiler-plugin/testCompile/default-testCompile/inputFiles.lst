@@ -1,1 +1,12 @@
+D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\controllers\ContentControllerTest.java
 D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\MiApiApplicationTests.java
+D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\services\ContentGenreServiceTest.java
+D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\services\ContentPlatformServiceTest.java
+D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\services\ContentServiceTest.java
+D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\services\EpisodeServiceTest.java
+D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\services\EpisodeWatchServiceTest.java
+D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\services\GenreServiceTest.java
+D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\services\PlatformServiceTest.java
+D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\services\SeasonServiceTest.java
+D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\services\UserContentServiceTest.java
+D:\Projects\Software\FIlm Vault\film-vault-backend\src\test\java\com\filmvault\miapi\services\UserServiceTest.java
